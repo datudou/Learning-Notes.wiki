@@ -6,3 +6,7 @@
  * CSS
  * [React](https://github.com/datudou/Article/wiki/React)
  * HTML
+
+## 语言
+ * Javascript
+ * Scala.js
