@@ -5,7 +5,7 @@
 ## 前端开发
  * CSS
  * [React](https://github.com/datudou/Article/wiki/React)
- * HTML
+ * HTML5
 
 ## 语言
  * Javascript
